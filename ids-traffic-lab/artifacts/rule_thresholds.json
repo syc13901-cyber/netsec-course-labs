@@ -1,0 +1,6 @@
+{
+  "packets_per_second_p99": 1000000.0,
+  "bytes_per_second_p99": 274000000.0,
+  "forward_backward_ratio_p99": 2.5,
+  "syn_count_min": 4
+}

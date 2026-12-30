@@ -1,0 +1,5 @@
+﻿sample_id,label,method,path,query,anomaly_score
+4b2d9c39fdcf32418b417277d64640ca5b5fc4a96387391100ce9d5d1ce04453,1,POST,/tienda1/publico/entrar.jsp,,0.9950503308772239
+6f6c0f08a874a1070d28adeac1b16e0996233810136de0a96732b24a14869034,0,POST,/tienda1/publico/pagar.jsp,,0.07772215571004396
+f6405ca91b0a2fa1f0368e48ee3af9cd6251f928fbdeb2ca67083e79a8623b40,0,GET,/tienda1/publico/autenticar.jsp,modo=entrar&login=cross&pwd=tab5Nera&remember=off&B1=Entrar,0.20043199798061553
+2f23f70b99371764bffbe679613599588073997b153cee6854aa9a68a2b10ff6,1,GET,/tienda1/miembros/editar.jsp,modo=registro&login=kawaguch&password=corintio&nombre=Quintiliano&apellidos=Torrellas&email=felder%40thw-adm.cz&dni=57023538Y&direccion=Pl.+Volta+178+12%3FB&ciudadA=Castellote&cp=46118&provincia=Teruel&ntc=9801504936888930&B1=Registrar,0.5205229427359092

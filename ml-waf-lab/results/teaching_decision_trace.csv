@@ -1,0 +1,2 @@
+﻿score,threshold,score >= threshold,decision
+0.29904436309580434,0.32960730134398386,False,ALLOW

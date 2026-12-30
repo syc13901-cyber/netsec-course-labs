@@ -1,0 +1,4 @@
+﻿sample_id,label,method,path,query,body,prediction,rule_hits
+a3c08151b250c1a4274bafb3ab296a3dfb10df6fea076a16094b571f2a194c57,1,POST,/tienda1/publico/pagar.jsp,,modo=insertar&precio=9437&B1=bob%40%3CSCRipt%3Ealert%28Paros%29%3C%2FscrIPT%3E.parosproxy.org,1,XSS_TAG
+39cb146e5ccfca2d32b475853d39e282e7c4f6199844818a75db72805382a46d,1,POST,/tienda1/publico/anadir.jsp,,id=2&nombre=Vino+Riojaparos%2522%2Bstyle%253D%2522background%253Aurl%2528javascript%253Aalert%2528%2527Paros%2527%2529%2529%26id%3D2&precio=85&cantidad=22&B1=A%F1adir+al+carrito,1,XSS_TAG
+c0c93c22659e9cc45554240845a45d6682c6096a6e2db01d6ccdc944b49a1774,1,GET,/tienda1/publico/registro.jsp,modo=registro&login=cumming&password=5AleAR&nombre=Florencio&apellidos=any%253F%250D%250ASet-cookie%253A%2BTamper%253D1041264011025374727&email=bacskal_pavan%40smsgay.aw&dni=67854500S&direccion=C%2F+Andres+Mu%F1oz+Perez%2C+54%2C+&ciudad=Huete&cp=04838&provincia=Huelva&ntc=6200992678316221&B1=Registrar,,1,CRLF_HEADER

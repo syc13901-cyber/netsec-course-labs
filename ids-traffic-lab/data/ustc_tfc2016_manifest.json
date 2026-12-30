@@ -1,0 +1,533 @@
+{
+  "dataset": "USTC-TFC2016",
+  "task": "binary network traffic intrusion detection",
+  "source_root": "original USTC-TFC2016 archive; removed after verified full split",
+  "selection": {
+    "seed": 42,
+    "train_ratio": 0.75,
+    "sampling": "none; all IPv4 TCP/UDP bidirectional flows are included",
+    "split_unit": "canonical bidirectional IPv4 TCP/UDP five-tuple"
+  },
+  "categories": [
+    {
+      "family": "Benign",
+      "category": "BitTorrent",
+      "label": 0,
+      "source_pcaps": [
+        "Benign/BitTorrent.pcap"
+      ],
+      "source_flow_count": 7517,
+      "source_packets": 15000,
+      "source_captured_bytes": 7446364,
+      "unsupported_packets": 0,
+      "outputs": {
+        "train": {
+          "path": "data/train/normal/BitTorrent/BitTorrent.pcap",
+          "flows": 5637,
+          "packets": 11250,
+          "captured_bytes": 5555625,
+          "file_bytes": 5735649,
+          "sha256": "a1643037845b9a9ed7243ab0e52d566449aa07028114d6cbee39bd393b708bb9"
+        },
+        "test": {
+          "path": "data/test/normal/BitTorrent/BitTorrent.pcap",
+          "flows": 1880,
+          "packets": 3750,
+          "captured_bytes": 1890739,
+          "file_bytes": 1950763,
+          "sha256": "b57ffbc73d36be4813c948fcce43878ef0fdaa50a8e367aa997d231baa0c6ebd"
+        }
+      }
+    },
+    {
+      "family": "Benign",
+      "category": "FTP",
+      "label": 0,
+      "source_pcaps": [
+        "Benign/FTP.pcap"
+      ],
+      "source_flow_count": 101037,
+      "source_packets": 360000,
+      "source_captured_bytes": 57406423,
+      "unsupported_packets": 0,
+      "outputs": {
+        "train": {
+          "path": "data/train/normal/FTP/FTP.pcap",
+          "flows": 75777,
+          "packets": 270412,
+          "captured_bytes": 43243780,
+          "file_bytes": 47570396,
+          "sha256": "37684d81dbe60a9af5da9b017c03fd5cd201db2c299bd6ac7d9c655b8882b47d"
+        },
+        "test": {
+          "path": "data/test/normal/FTP/FTP.pcap",
+          "flows": 25260,
+          "packets": 89588,
+          "captured_bytes": 14162643,
+          "file_bytes": 15596075,
+          "sha256": "b5eb65a1a0902659ea06ea93cbc2d2edeba0752127a253fd9bcedc05befd0f11"
+        }
+      }
+    },
+    {
+      "family": "Benign",
+      "category": "Facetime",
+      "label": 0,
+      "source_pcaps": [
+        "Benign/Facetime.pcap"
+      ],
+      "source_flow_count": 6000,
+      "source_packets": 6000,
+      "source_captured_bytes": 2423049,
+      "unsupported_packets": 0,
+      "outputs": {
+        "train": {
+          "path": "data/train/normal/Facetime/Facetime.pcap",
+          "flows": 4500,
+          "packets": 4500,
+          "captured_bytes": 1817600,
+          "file_bytes": 1889624,
+          "sha256": "22d82f726bcd4ab0e082be5a1e39b1bdc428c6cd56ac99d0f457172e2716efd0"
+        },
+        "test": {
+          "path": "data/test/normal/Facetime/Facetime.pcap",
+          "flows": 1500,
+          "packets": 1500,
+          "captured_bytes": 605449,
+          "file_bytes": 629473,
+          "sha256": "589a6bd781d23f51aba693ff9c9a957d78c23da1ba7eea75d56f11b813566b3b"
+        }
+      }
+    },
+    {
+      "family": "Benign",
+      "category": "Gmail",
+      "label": 0,
+      "source_pcaps": [
+        "Benign/Gmail.pcap"
+      ],
+      "source_flow_count": 8629,
+      "source_packets": 25000,
+      "source_captured_bytes": 9097296,
+      "unsupported_packets": 0,
+      "outputs": {
+        "train": {
+          "path": "data/train/normal/Gmail/Gmail.pcap",
+          "flows": 6471,
+          "packets": 18630,
+          "captured_bytes": 6802722,
+          "file_bytes": 7100826,
+          "sha256": "a93be2f720463b2b8e128bcce969848a3f3aa96f13e81ef88f714a8b70ed6f4a"
+        },
+        "test": {
+          "path": "data/test/normal/Gmail/Gmail.pcap",
+          "flows": 2158,
+          "packets": 6370,
+          "captured_bytes": 2294574,
+          "file_bytes": 2396518,
+          "sha256": "9effb30c9f027cf32c4bd8a03f13ca9fdb0c8880c7c594d8deaa88d723411298"
+        }
+      }
+    },
+    {
+      "family": "Benign",
+      "category": "MySQL",
+      "label": 0,
+      "source_pcaps": [
+        "Benign/MySQL.pcap"
+      ],
+      "source_flow_count": 86089,
+      "source_packets": 200000,
+      "source_captured_bytes": 20250466,
+      "unsupported_packets": 0,
+      "outputs": {
+        "train": {
+          "path": "data/train/normal/MySQL/MySQL.pcap",
+          "flows": 64566,
+          "packets": 150065,
+          "captured_bytes": 15179575,
+          "file_bytes": 17580639,
+          "sha256": "56c061d6eb2e1b4562ddf93733049fc30b6e63c363ddbd20d907a63452dc7617"
+        },
+        "test": {
+          "path": "data/test/normal/MySQL/MySQL.pcap",
+          "flows": 21523,
+          "packets": 49935,
+          "captured_bytes": 5070891,
+          "file_bytes": 5869875,
+          "sha256": "033492794f7597751a251e031c5e73252bc625da2f0be84a1f1877b8eb802638"
+        }
+      }
+    },
+    {
+      "family": "Benign",
+      "category": "Outlook",
+      "label": 0,
+      "source_pcaps": [
+        "Benign/Outlook.pcap"
+      ],
+      "source_flow_count": 7524,
+      "source_packets": 15000,
+      "source_captured_bytes": 11471468,
+      "unsupported_packets": 0,
+      "outputs": {
+        "train": {
+          "path": "data/train/normal/Outlook/Outlook.pcap",
+          "flows": 5643,
+          "packets": 11255,
+          "captured_bytes": 8602197,
+          "file_bytes": 8782301,
+          "sha256": "632de37c2d3651fd576e4cc37ca561700e04e7a97155e4b7965c7ccd688f4c53"
+        },
+        "test": {
+          "path": "data/test/normal/Outlook/Outlook.pcap",
+          "flows": 1881,
+          "packets": 3745,
+          "captured_bytes": 2869271,
+          "file_bytes": 2929215,
+          "sha256": "3b8ec16a0ad75169d558c35e2469ba9a5ce0a1d0c6ef55d03315f2bfc096b886"
+        }
+      }
+    },
+    {
+      "family": "Benign",
+      "category": "Skype",
+      "label": 0,
+      "source_pcaps": [
+        "Benign/Skype.pcap"
+      ],
+      "source_flow_count": 6321,
+      "source_packets": 12000,
+      "source_captured_bytes": 4241958,
+      "unsupported_packets": 0,
+      "outputs": {
+        "train": {
+          "path": "data/train/normal/Skype/Skype.pcap",
+          "flows": 4740,
+          "packets": 8991,
+          "captured_bytes": 3187794,
+          "file_bytes": 3331674,
+          "sha256": "68e0edefda2bd6601d4135f2d9f1d7c078e25a4610e130f9adcdea7a6854012f"
+        },
+        "test": {
+          "path": "data/test/normal/Skype/Skype.pcap",
+          "flows": 1581,
+          "packets": 3009,
+          "captured_bytes": 1054164,
+          "file_bytes": 1102332,
+          "sha256": "508dec8253b615e3660342fcb891e0515801c593595d652975ddd962501b5f10"
+        }
+      }
+    },
+    {
+      "family": "Benign",
+      "category": "WorldOfWarcraft",
+      "label": 0,
+      "source_pcaps": [
+        "Benign/WorldOfWarcraft.pcap"
+      ],
+      "source_flow_count": 7883,
+      "source_packets": 140000,
+      "source_captured_bytes": 13391871,
+      "unsupported_packets": 0,
+      "outputs": {
+        "train": {
+          "path": "data/train/normal/WorldOfWarcraft/WorldOfWarcraft.pcap",
+          "flows": 5912,
+          "packets": 105040,
+          "captured_bytes": 10047400,
+          "file_bytes": 11728064,
+          "sha256": "e88a6e3d10c7186ac4397e2b8983b0daf22ffb0179b7b423664febd670a6bb23"
+        },
+        "test": {
+          "path": "data/test/normal/WorldOfWarcraft/WorldOfWarcraft.pcap",
+          "flows": 1971,
+          "packets": 34960,
+          "captured_bytes": 3344471,
+          "file_bytes": 3903855,
+          "sha256": "4c7424718624b922d702f2a1c7a9d0f7c6d4f123326445b3ae47c7086281b238"
+        }
+      }
+    },
+    {
+      "family": "Malware",
+      "category": "Cridex",
+      "label": 1,
+      "source_pcaps": [
+        "Malware/Cridex/Cridex.pcap"
+      ],
+      "source_flow_count": 16385,
+      "source_packets": 461548,
+      "source_captured_bytes": 91968885,
+      "unsupported_packets": 11568,
+      "outputs": {
+        "train": {
+          "path": "data/train/attack/Cridex/Cridex.pcap",
+          "flows": 12288,
+          "packets": 348264,
+          "captured_bytes": 69162503,
+          "file_bytes": 74734751,
+          "sha256": "47231df2a423263a0154d27ecfc15428fa18a761719fd31fcca3be545633735f"
+        },
+        "test": {
+          "path": "data/test/attack/Cridex/Cridex.pcap",
+          "flows": 4097,
+          "packets": 113284,
+          "captured_bytes": 22806382,
+          "file_bytes": 24618950,
+          "sha256": "d2de8efb92c07be0832e585ef7ac2349cd35ca7139aa470c6ed593559ef4560c"
+        }
+      }
+    },
+    {
+      "family": "Malware",
+      "category": "Geodo",
+      "label": 1,
+      "source_pcaps": [
+        "Malware/Geodo/Geodo.pcap"
+      ],
+      "source_flow_count": 40945,
+      "source_packets": 250000,
+      "source_captured_bytes": 26271603,
+      "unsupported_packets": 81770,
+      "outputs": {
+        "train": {
+          "path": "data/train/attack/Geodo/Geodo.pcap",
+          "flows": 30708,
+          "packets": 207876,
+          "captured_bytes": 21885472,
+          "file_bytes": 25211512,
+          "sha256": "d4ed6ce6a2015de5d5b1816bb88051a520ca4a45b38c1c92fe52419542d3b73d"
+        },
+        "test": {
+          "path": "data/test/attack/Geodo/Geodo.pcap",
+          "flows": 10237,
+          "packets": 42124,
+          "captured_bytes": 4386131,
+          "file_bytes": 5060139,
+          "sha256": "d11a942e42dc1eb6cac2d36171f12ad245858541f7f935a238821d4cf47b0a98"
+        }
+      }
+    },
+    {
+      "family": "Malware",
+      "category": "Htbot",
+      "label": 1,
+      "source_pcaps": [
+        "Malware/Htbot/Htbot.pcap"
+      ],
+      "source_flow_count": 6339,
+      "source_packets": 171569,
+      "source_captured_bytes": 84929458,
+      "unsupported_packets": 7822,
+      "outputs": {
+        "train": {
+          "path": "data/train/attack/Htbot/Htbot.pcap",
+          "flows": 4754,
+          "packets": 131148,
+          "captured_bytes": 65604798,
+          "file_bytes": 67703190,
+          "sha256": "d3f39ee230e4f1bda4f363fefc83f4411dd623f440e0005824202e8c12999951"
+        },
+        "test": {
+          "path": "data/test/attack/Htbot/Htbot.pcap",
+          "flows": 1585,
+          "packets": 40421,
+          "captured_bytes": 19324660,
+          "file_bytes": 19971420,
+          "sha256": "cb821ca3669adba886c12653d465b9e5cf282a3fe9144f0a4a1476a2070921ce"
+        }
+      }
+    },
+    {
+      "family": "Malware",
+      "category": "Miuref",
+      "label": 1,
+      "source_pcaps": [
+        "Malware/Miuref.pcap"
+      ],
+      "source_flow_count": 13478,
+      "source_packets": 88560,
+      "source_captured_bytes": 15779755,
+      "unsupported_packets": 15859,
+      "outputs": {
+        "train": {
+          "path": "data/train/attack/Miuref/Miuref.pcap",
+          "flows": 10108,
+          "packets": 70419,
+          "captured_bytes": 12231656,
+          "file_bytes": 13358384,
+          "sha256": "95f8a8bb7a601d315e1f211424527d1aee09fb98bbad1dd0aaf68a7f4edc5100"
+        },
+        "test": {
+          "path": "data/test/attack/Miuref/Miuref.pcap",
+          "flows": 3370,
+          "packets": 18141,
+          "captured_bytes": 3548099,
+          "file_bytes": 3838379,
+          "sha256": "b13406c1c7c3d4b3f07a26e10fa3aaf883841c90a1c6a53f7aaf1e0ea4a90f91"
+        }
+      }
+    },
+    {
+      "family": "Malware",
+      "category": "Neris",
+      "label": 1,
+      "source_pcaps": [
+        "Malware/Neris/Neris.pcap"
+      ],
+      "source_flow_count": 33791,
+      "source_packets": 499218,
+      "source_captured_bytes": 86540449,
+      "unsupported_packets": 2240,
+      "outputs": {
+        "train": {
+          "path": "data/train/attack/Neris/Neris.pcap",
+          "flows": 25343,
+          "packets": 408334,
+          "captured_bytes": 66876710,
+          "file_bytes": 73410078,
+          "sha256": "1366a642715329fa3d6970e3c35ec0f387bb0a2e8a8b7474106a5f629723d409"
+        },
+        "test": {
+          "path": "data/test/attack/Neris/Neris.pcap",
+          "flows": 8448,
+          "packets": 90884,
+          "captured_bytes": 19663739,
+          "file_bytes": 21117907,
+          "sha256": "c45c1dcf03e578fe28d0a70196711b110efd19bc5740b61cd3c7825a5201821b"
+        }
+      }
+    },
+    {
+      "family": "Malware",
+      "category": "Nsis-ay",
+      "label": 1,
+      "source_pcaps": [
+        "Malware/Nsis-ay/Nsis-ay.pcap"
+      ],
+      "source_flow_count": 6069,
+      "source_packets": 352266,
+      "source_captured_bytes": 289266098,
+      "unsupported_packets": 1037,
+      "outputs": {
+        "train": {
+          "path": "data/train/attack/Nsis-ay/Nsis-ay.pcap",
+          "flows": 4551,
+          "packets": 268984,
+          "captured_bytes": 219193722,
+          "file_bytes": 223497490,
+          "sha256": "b852f1de0ac90ff7f00402320f99083ed7f88ff9c0c2dcd65909a83c8840ac63"
+        },
+        "test": {
+          "path": "data/test/attack/Nsis-ay/Nsis-ay.pcap",
+          "flows": 1518,
+          "packets": 83282,
+          "captured_bytes": 70072376,
+          "file_bytes": 71404912,
+          "sha256": "949bd9b080e722e18556aea2c75c03f142ec8def98ce45120f2f6794ea7b1a4b"
+        }
+      }
+    },
+    {
+      "family": "Malware",
+      "category": "Shifu",
+      "label": 1,
+      "source_pcaps": [
+        "Malware/Shifu/Shifu.pcap"
+      ],
+      "source_flow_count": 9631,
+      "source_packets": 500000,
+      "source_captured_bytes": 52753722,
+      "unsupported_packets": 241357,
+      "outputs": {
+        "train": {
+          "path": "data/train/attack/Shifu/Shifu.pcap",
+          "flows": 7223,
+          "packets": 491797,
+          "captured_bytes": 51946906,
+          "file_bytes": 59815682,
+          "sha256": "e4cd229c9259bd2d8fbe9b0a688ce640d9919953ab5377b45922c2135ac56cd5"
+        },
+        "test": {
+          "path": "data/test/attack/Shifu/Shifu.pcap",
+          "flows": 2408,
+          "packets": 8203,
+          "captured_bytes": 806816,
+          "file_bytes": 938088,
+          "sha256": "84fee129b63181e41f5ce75758578b2091f28bd70c96e8911d7ba110d1c9f39a"
+        }
+      }
+    },
+    {
+      "family": "Malware",
+      "category": "Virut",
+      "label": 1,
+      "source_pcaps": [
+        "Malware/Virut/Virut.pcap"
+      ],
+      "source_flow_count": 33103,
+      "source_packets": 440625,
+      "source_captured_bytes": 107521990,
+      "unsupported_packets": 3398,
+      "outputs": {
+        "train": {
+          "path": "data/train/attack/Virut/Virut.pcap",
+          "flows": 24827,
+          "packets": 334113,
+          "captured_bytes": 82848735,
+          "file_bytes": 88194567,
+          "sha256": "d7812c8af7b83a54556a46ae7b3f22e7d7642b995b17755e6446fe67261a00a1"
+        },
+        "test": {
+          "path": "data/test/attack/Virut/Virut.pcap",
+          "flows": 8276,
+          "packets": 106512,
+          "captured_bytes": 24673255,
+          "file_bytes": 26377471,
+          "sha256": "04e818cb32b231a4ac8f951ddb6170f606e8f072ade24f819271754351aeb2be"
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 115.775,
+  "excluded_categories": [
+    {
+      "category": "SMB",
+      "family": "Benign",
+      "reason": "dominates benign PCAP size",
+      "source_flow_count": 38937,
+      "source_packets": 925453
+    },
+    {
+      "category": "Weibo",
+      "family": "Benign",
+      "reason": "dominates benign PCAP size",
+      "source_flow_count": 39950,
+      "source_packets": 1210060
+    },
+    {
+      "category": "Tinba",
+      "family": "Malware",
+      "reason": "smallest malware PCAP; removed to keep 8 benign and 8 malware categories",
+      "source_flow_count": 8503,
+      "source_packets": 22000
+    },
+    {
+      "category": "Zeus",
+      "family": "Malware",
+      "reason": "smallest malware PCAP; removed to keep 8 benign and 8 malware categories",
+      "source_flow_count": 10970,
+      "source_packets": 93141
+    }
+  ],
+  "final_summary": {
+    "benign_categories": 8,
+    "malware_categories": 8,
+    "train_flows": 293048,
+    "test_flows": 97693,
+    "total_flows": 390741,
+    "packets": 3536786,
+    "file_bytes": 937350199
+  }
+}

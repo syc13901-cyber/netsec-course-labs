@@ -1,0 +1,25 @@
+﻿direction,ngram,weight
+toward anomaly,dA=,6.278466014084178
+toward anomaly,oA=,5.645142899240219
+toward anomaly,caja/,5.605023585724642
+toward anomaly,rmar/,5.59057986085634
+toward anomaly,mar/,5.59057986085634
+toward anomaly,ja/,5.573918932752458
+toward anomaly,aja/,5.573918932752458
+toward anomaly,ar/,5.479791919043544
+toward anomaly,B1A,4.246311242384385
+toward anomaly,B1A=,4.246311242384385
+toward anomaly,&B1A,4.246311242384385
+toward anomaly,&B1A=,4.246311242384385
+toward normal,ar&,-2.111166256757548
+toward normal,r&p,-1.8498008323205692
+toward normal,r&pre,-1.7418632009533934
+toward normal,rtar&,-1.7418632009533934
+toward normal,ar&pr,-1.7418632009533934
+toward normal,r&pr,-1.7418632009533934
+toward normal,tar&p,-1.7357811379643686
+toward normal,ar&p,-1.71221892011945
+toward normal,tar&,-1.6003222739366185
+toward normal,d=1&n,-1.572556782563873
+toward normal,id=1&,-1.572556782563873
+toward normal,d=3&n,-1.5528066642340617

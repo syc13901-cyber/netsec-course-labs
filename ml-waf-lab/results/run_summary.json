@@ -1,0 +1,110 @@
+{
+  "seed": 42,
+  "python": "3.12.10",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.1",
+    "matplotlib": "3.9.2",
+    "nbformat": "5.10.4",
+    "nbclient": "0.8.0"
+  },
+  "dataset_sha256": {
+    "train": "671f2639fb9300ae3cb96a9d292b0ea7c994f73457bfbb55e8e77a93a42d37ac",
+    "validation": "3d3f89991c29237565550a1359ccc2f5d29637abf1a4250699072b1c968bb33a",
+    "test": "1a05ec2235974b89c75128f134f7f1a03e9513128ab7c12e0ea65dc18431b9aa"
+  },
+  "train_rows": 9000,
+  "validation_rows": 3000,
+  "test_rows": 3000,
+  "max_validation_fpr": 0.05,
+  "selected_threshold": 0.32960730134398386,
+  "selected_validation_metrics": {
+    "tn": 1710,
+    "fp": 90,
+    "fn": 145,
+    "tp": 1055,
+    "accuracy": 0.9216666666666666,
+    "precision": 0.9213973799126638,
+    "recall": 0.8791666666666667,
+    "f1": 0.8997867803837953,
+    "fpr": 0.05,
+    "fnr": 0.12083333333333333
+  },
+  "fit_seconds": 4.400405799999135,
+  "test_metrics": {
+    "Rules": {
+      "tn": 1800.0,
+      "fp": 0.0,
+      "fn": 1063.0,
+      "tp": 137.0,
+      "accuracy": 0.6456666666666667,
+      "precision": 1.0,
+      "recall": 0.11416666666666667,
+      "f1": 0.2049364248317128,
+      "fpr": 0.0,
+      "fnr": 0.8858333333333334
+    },
+    "ML @ 0.50": {
+      "tn": 1797.0,
+      "fp": 3.0,
+      "fn": 294.0,
+      "tp": 906.0,
+      "accuracy": 0.901,
+      "precision": 0.9966996699669967,
+      "recall": 0.755,
+      "f1": 0.8591749644381224,
+      "fpr": 0.0016666666666666668,
+      "fnr": 0.245
+    },
+    "ML @ val-selected": {
+      "tn": 1724.0,
+      "fp": 76.0,
+      "fn": 155.0,
+      "tp": 1045.0,
+      "accuracy": 0.923,
+      "precision": 0.9322033898305084,
+      "recall": 0.8708333333333333,
+      "f1": 0.9004739336492891,
+      "fpr": 0.042222222222222223,
+      "fnr": 0.12916666666666668
+    },
+    "IF @ normal-cal": {
+      "tn": 1713.0,
+      "fp": 87.0,
+      "fn": 1163.0,
+      "tp": 37.0,
+      "accuracy": 0.5833333333333334,
+      "precision": 0.29838709677419356,
+      "recall": 0.030833333333333334,
+      "f1": 0.055891238670694864,
+      "fpr": 0.04833333333333333,
+      "fnr": 0.9691666666666666
+    }
+  },
+  "single_class": {
+    "algorithm": "TF-IDF + TruncatedSVD32 + IsolationForest",
+    "train_rows": 5400,
+    "source_train_sha256": "671f2639fb9300ae3cb96a9d292b0ea7c994f73457bfbb55e8e77a93a42d37ac",
+    "normal_subset_selected_by_student": true,
+    "fit_uses_attack_labels": false,
+    "calibration_rows": 1800,
+    "calibration_uses_anomalies": false,
+    "max_calibration_fpr": 0.05,
+    "threshold": 0.495626676847536,
+    "calibration_fpr": 0.05,
+    "validation_metrics": {
+      "tn": 1710,
+      "fp": 90,
+      "fn": 1176,
+      "tp": 24,
+      "accuracy": 0.578,
+      "precision": 0.21052631578947367,
+      "recall": 0.02,
+      "f1": 0.0365296803652968,
+      "fpr": 0.05,
+      "fnr": 0.98
+    }
+  }
+}

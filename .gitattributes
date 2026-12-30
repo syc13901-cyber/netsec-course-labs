@@ -1,0 +1,2 @@
+# The only file exceeding GitHub's 100 MiB limit is stored via Git LFS.
+ids-traffic-lab/data/train/attack/Nsis-ay/Nsis-ay.pcap filter=lfs diff=lfs merge=lfs -text

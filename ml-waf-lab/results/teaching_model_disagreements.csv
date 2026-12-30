@@ -1,0 +1,4 @@
+﻿sample_id,label,method,path,query,ml_score,ml_threshold,ml_decision,if_score,if_threshold,if_decision
+4b2d9c39fdcf32418b417277d64640ca5b5fc4a96387391100ce9d5d1ce04453,1,POST,/tienda1/publico/entrar.jsp,,0.9950503308772239,0.32960730134398386,BLOCK,0.38409641757707025,0.495626676847536,ALLOW
+2f23f70b99371764bffbe679613599588073997b153cee6854aa9a68a2b10ff6,1,GET,/tienda1/miembros/editar.jsp,modo=registro&login=kawaguch&password=corintio&nombre=Quintiliano&apellidos=Torrellas&email=felder%40thw-adm.cz&dni=57023538Y&direccion=Pl.+Volta+178+12%3FB&ciudadA=Castellote&cp=46118&provincia=Teruel&ntc=9801504936888930&B1=Registrar,0.5205229427359092,0.32960730134398386,BLOCK,0.38559892584919636,0.495626676847536,ALLOW
+e8cd67d418d384a3e15db661b31126c789b4b2cb302c1789aeb46e3bfdb6c4a3,1,GET,/tienda1/publico/anadir.jsp,id=2&nombre=Ques%2Bo+Manchego&precio=85&cantidad=9&B1=A%F1adir+al+carrito,0.80558114394467,0.32960730134398386,BLOCK,0.45903046289025645,0.495626676847536,ALLOW

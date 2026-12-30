@@ -1,0 +1,9 @@
+scenario,method,path,query,body
+普通购物参数,GET,/tienda1/publico/anadir.jsp,id=2&nombre=Vino+Rioja&precio=55&cantidad=1&B1=Anadir,
+普通搜索（陌生路径）,GET,/search,q=python+notebook,
+正常技术文章检索，可能误报,GET,/articles/search,q=%3Cscript%3E+example+union+select+tutorial,
+正常特殊字符搜索，可能误报,GET,/search,q=how+to+write+..%2F+in+documentation,
+可疑 SQL 片段,GET,/tienda1/publico/productos.jsp,id=1%27+OR+%271%27=%271,
+可疑编码脚本片段,POST,/comment,,text=%253Cscript%253Ealert%25281%2529%253C%252Fscript%253E
+可疑路径穿越片段,GET,/download,file=..%2F..%2Fexample.conf,
+格式异常但意图未知,POST,/tienda1/publico/registro.jsp,,nombre=Ana&telefono=abc&edad=unknown

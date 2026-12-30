@@ -1,0 +1,63 @@
+{
+  "dataset": "HTTP DATASET CSIC 2010",
+  "seed": 42,
+  "source_commit": "c1f762a9b5e7ccd756a8fa5293f3f164e47e69d1",
+  "sources": [
+    {
+      "filename": "normalTrafficTraining.txt",
+      "url": "https://gitlab.fing.edu.uy/gsi/web-application-attacks-datasets/-/raw/c1f762a9b5e7ccd756a8fa5293f3f164e47e69d1/csic_2010/normalTrafficTraining.txt",
+      "bytes": 20640988,
+      "sha256": "d3344377d4721b03b906ca232ab44bfd81b9c1356f967ec9d348532ec420f000",
+      "rows": 36000
+    },
+    {
+      "filename": "normalTrafficTest.txt",
+      "url": "https://gitlab.fing.edu.uy/gsi/web-application-attacks-datasets/-/raw/c1f762a9b5e7ccd756a8fa5293f3f164e47e69d1/csic_2010/normalTrafficTest.txt",
+      "bytes": 20599204,
+      "sha256": "f4526669566789be7fd99f79e1bc2989ab39e74ab7ed5d667621fe23dce4ea6f",
+      "rows": 36000
+    },
+    {
+      "filename": "anomalousTrafficTest.txt",
+      "url": "https://gitlab.fing.edu.uy/gsi/web-application-attacks-datasets/-/raw/c1f762a9b5e7ccd756a8fa5293f3f164e47e69d1/csic_2010/anomalousTrafficTest.txt",
+      "bytes": 16090299,
+      "sha256": "ec77d784966896330869c5b596ede6a716101c14b5f139144915bb10822a03e1",
+      "rows": 25065
+    }
+  ],
+  "original_rows": 97065,
+  "canonical_groups": 34067,
+  "conflicting_groups_dropped": 10,
+  "conflicting_rows_dropped": 12060,
+  "duplicate_rows_removed": 50948,
+  "clean_unique_rows": 34057,
+  "selected_rows": 15000,
+  "excluded_after_sampling": 19057,
+  "splits": {
+    "train": {
+      "rows": 9000,
+      "normal": 5400,
+      "anomalous": 3600,
+      "sha256": "671f2639fb9300ae3cb96a9d292b0ea7c994f73457bfbb55e8e77a93a42d37ac"
+    },
+    "validation": {
+      "rows": 3000,
+      "normal": 1800,
+      "anomalous": 1200,
+      "sha256": "3d3f89991c29237565550a1359ccc2f5d29637abf1a4250699072b1c968bb33a"
+    },
+    "test": {
+      "rows": 3000,
+      "normal": 1800,
+      "anomalous": 1200,
+      "sha256": "1a05ec2235974b89c75128f134f7f1a03e9513128ab7c12e0ea65dc18431b9aa"
+    }
+  },
+  "split_policy": "监督学习重新组织；固定60/20/20分层；每个canonical_key仅保留一条，冲突组全部排除",
+  "canonicalization": "8轮百分号解码；表单加号仅首次替换；UTF-8优先/Latin-1回退；NFC；casefold；空白折叠；参数排序",
+  "raw_headers_excluded": true,
+  "label_meaning": {
+    "0": "正常请求",
+    "1": "原数据集定义的异常，包含无恶意的格式异常"
+  }
+}

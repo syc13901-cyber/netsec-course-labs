@@ -1,0 +1,4 @@
+﻿sample_id,method,path,query,body,label,score
+8811c62e5081d8fa3aed72e4b9d258c1b55598d898ec52c7dd701ddfa1561e27,POST,/tienda1/publico/pagar.jsp,,modo=insertar&precio=540&B1=Pasar+por+caja,0,0.5337582488259798
+d39a0b1189bdde529ec83efcd105d9b0a2d57777b5238140e20328cab7444a5b,POST,/tienda1/publico/pagar.jsp,,modo=insertar&precio=5443&B1=Pasar+por+caja,0,0.5227749649150653
+2f5ec7f48567622d28e17a15169473371ef2ed9c2d6a28fdb19ba506ea87c8aa,GET,/tienda1/publico/pagar.jsp,modo=insertar&precio=5747&B1=Pasar+por+caja,,0,0.5221772470027609

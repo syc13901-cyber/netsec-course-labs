@@ -1,0 +1,4 @@
+﻿sample_id,method,path,query,body,label,score
+a7613a429bef5f6f3ce887615e9b43a4855c2b1023386ebb796e9708760e1c12,GET,/tienda1/publico/autenticar.jsp,modo=entrar&login=poi%2Cndex*t&pwd=tel7tipo&remember=off&B1=Entrar,,1,0.07469690178694163
+f4362d3d796d7cda348bb123c9179155cdfc4830433fab21523ebfab18a0cd9a,GET,/tienda1/publico/autenticar.jsp,modo=entrar&login=irice&pwd=13R%279B%2F02%2FtO&remember=off&B1=Entrar,,1,0.09145136463027805
+67085fdb9842461ed87f5e6bacdd4423b1f7b06d6de33165d7773101c4f4800d,GET,/tienda1/publico/autenticar.jsp,modo=entrar&login=s%27hire*ma%2Bn&pwd=Tau-2a4%FArgicA&remember=off&B1=Entrar,,1,0.0999218745738823
